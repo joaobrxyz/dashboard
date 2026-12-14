@@ -60,4 +60,3 @@ FAQ (Perguntas Frequentes)
 ===========================
 
 Se você tiver dúvidas sobre o Dashboard, verifique esta seção para ver se sua pergunta já foi respondida.
-
