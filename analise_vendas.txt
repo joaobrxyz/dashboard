@@ -1,0 +1,18 @@
+Dados das vendas: 
+         Data Vendedor Medicamento  Quantidade  Valor_Unitario  Valor_Total
+0  2024-03-15    Pedro    Aspirina          13            8.75       113.75
+1  2024-03-15    Maria  Ibuprofeno          11            4.21        46.31
+2  2024-03-15     João    Aspirina           9            5.69        51.21
+3  2024-03-15    Pedro    Aspirina           9            8.31        74.79
+4  2024-03-15     João    Aspirina          20            9.00       180.00
+
+Estatisticas Descritivas: 
+       Quantidade  Valor_Unitario  Valor_Total
+count  500.000000      500.000000   500.000000
+mean    10.380000        6.167680    63.802600
+std      5.719881        2.362875    44.752548
+min      1.000000        2.000000     2.550000
+25%      6.000000        4.107500    27.555000
+50%     10.000000        6.315000    55.595000
+75%     15.000000        8.367500    93.327500
+max     20.000000        9.990000   184.300000
